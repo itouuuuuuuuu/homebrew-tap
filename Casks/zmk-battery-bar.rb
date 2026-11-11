@@ -1,6 +1,6 @@
 cask "zmk-battery-bar" do
-  version "1.6.1"
-  sha256 "aa5fe556ae41679ac3d760628a2776c233a8b7eb4ec052477472f1ca954c83f5"
+  version "1.6.2"
+  sha256 "313d5b7d04873f5a1e8e24563641922931bdc67dcaeeb11b7d0c2426ed9b6def"
 
   url "https://github.com/itouuuuuuuuu/zmk-battery-bar/releases/download/v#{version}/ZMKBatteryBar-#{version}.zip"
   name "ZMK Battery Bar"
