@@ -1,8 +1,8 @@
 class Numii < Formula
   desc "Interactive wrapper for numi-cli smart calculator"
   homepage "https://github.com/itouuuuuuuuu/numii"
-  url "https://github.com/itouuuuuuuuu/numii/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "1edf7283c9487e0b524b2f1ad40d13dace8192f63b4c5734a8df4834757f8efb"
+  url "https://github.com/itouuuuuuuuu/numii/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "cfa715e73b4de24c237d17c2f9579e8e996204163802be133082deb6c76e40a5"
   license "MIT"
 
   depends_on "nikolaeu/numi/numi-cli"
